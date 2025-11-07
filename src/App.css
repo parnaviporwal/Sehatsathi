@@ -1,0 +1,14 @@
+.app {
+  text-align: center;
+  padding: 40px;
+  font-family: "Poppins", sans-serif;
+}
+
+h1 {
+  color: #2563eb;
+}
+
+p {
+  font-size: 18px;
+  color: #555;
+}
